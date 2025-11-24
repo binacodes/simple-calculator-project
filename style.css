@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   
+    background: linear-gradient(
+        270deg, 
+        #0a0a0a, 
+        #3a4452,
+        #0a0a0a,
+        #1c1e22   
+    );
+    background-size: 400% 400%; 
+    animation: gradientShift 15s ease infinite;
+}
+
+.calculator{
+    border:1px solid #bdbfc5;
+    padding:20px;
+    border-radius: 16px;
+    background: transparent;
+    box-shadow:0px 3px 15px rgba(113,115,119,0.5);
+    margin:0;
+}
+
+input{
+    width:100%;
+    border-radius: 0dvb;
+    padding:24px;
+    margin:11px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgbs(84,84,84,0.1);
+    font-size:40px;
+    text-align:right;
+    cursor:pointer;
+    color: #ffffff;
+}
+
+input:placeholder{
+    color:#ffffff;
+}
+button{
+    border:none;
+    width:90px;
+    height:60px;
+    margin:20px;
+    border-radius: 50%;
+    background: transparent;
+    color: #ffffff;
+    font-size:30px;
+    box-shadow: -8px -8px 15px rgba(255,255, 255,0.1);
+    cursor: pointer;
+}
+.equalBtn{
+    background-color: #ebb748c4;
+
+}
+
+.operator{
+    color:#f02271;
+
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%; 
+    }
+    50% {
+        background-position: 100% 50%; 
+    }
+    100% {
+        background-position: 0% 50%; 
+    }
+}
